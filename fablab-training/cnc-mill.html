@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CNC Mill | FabLab Certification Hub</title>
+<link href="assets/style.css" rel="stylesheet"/>
+<script defer="" src="assets/script.js"></script>
+<style id="lockwood-merged-bridge-styles">
+  .ls-bridge-nav{font-family:Arial,Helvetica,sans-serif;background:#003399;color:#fff;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;box-shadow:0 4px 16px rgba(0,0,0,.16);position:relative;z-index:9999}
+  .ls-bridge-nav a{color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:7px 10px;transition:background .2s ease,transform .2s ease}
+  .ls-bridge-nav a:hover{background:rgba(255,255,255,.16);transform:translateY(-1px)}
+  .ls-bridge-brand{display:flex;align-items:center;gap:8px;font-weight:900;letter-spacing:.01em}
+  .ls-bridge-mark{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:10px;background:#33cc66;color:#003399;font-weight:900}
+  .ls-bridge-links{display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+  .ls-bridge-cta{background:#ffcc00!important;color:#172033!important}
+</style>
+<link href="assets/site-enhancements.css" rel="stylesheet"/></head>
+<body><header class="site-header"><div class="nav"><a class="brand" href="index.html"><span class="brand-mark">LS</span><span>FabLab Certification Hub</span></a><nav class="nav-links"><a href="index.html">Home</a><a href="level-1.html">Level 1</a><a href="level-2.html">Level 2</a><a href="level-3.html">Level 3</a><a href="level-4.html">Level 4</a></nav></div></header><nav aria-label="Student quick links" class="ls-student-dashboard-bar"><a href="../student-dashboard.html">Dashboard</a><a href="../courses.html">Courses</a><a href="../fablab.html">FabLab</a><a href="index.html">Certifications</a><a href="tool-directory.html">Tool Directory</a><a href="lab-safety-contract.html">Safety Contract</a><a href="../fabrication.html">Fabrication Request</a><a href="../fablab-faq.html">FAQ</a></nav><nav aria-label="Breadcrumb" class="ls-breadcrumbs"><a href="../index.html">Home</a> <span>›</span> <a href="../fablab.html">FabLab</a> <span>›</span> <a href="index.html">Certifications</a> <span>›</span> <span>CNC Mill</span></nav><section aria-label="FabLab start here" class="ls-start-here">
+<div><strong>Start Here</strong><p>Begin with safety expectations and certification before using FabLab tools or submitting fabrication work.</p></div>
+<div><a href="index.html">Start Certification</a> <a href="../fabrication.html">Submit Fabrication Request</a></div>
+</section><section aria-label="Tool requirements" class="ls-tool-requirements">
+<h2>Before You Use This Tool</h2>
+<div class="ls-requirement-grid">
+<div class="ls-req-card"><strong>Required Certification</strong><span>Level 3: CNC Certification</span></div>
+<div class="ls-req-card"><strong>Required PPE</strong><span>Safety glasses, secured hair/clothing, supervised operation</span></div>
+<div class="ls-req-card"><strong>Required File / Plan</strong><span>Fusion 360 CAM setup or approved toolpath</span></div>
+<div class="ls-req-card"><strong>Common Mistake</strong><span>Secure stock, verify zero, and review toolpath before cutting.</span></div>
+</div>
+</section>
+<section class="hero"><div class="hero-inner"><div class="breadcrumbs"><a href="level-3.html">Level 3</a> / CNC</div><div class="eyebrow">Advanced Equipment</div><h1>CNC Certification</h1><p>Choose the machine-specific CNC page for the DMC2 Mini, FoxAlien, or Genmitsu platform.</p></div></section>
+<section><div class="container grid">
+<div class="card span-7"><h2>Machine-Specific Training</h2><div class="subpage-list"><a href="tools/dmc2-mini-cnc.html"><strong>DMC2 Mini CNC Mill</strong><span>CNC Mill training page</span></a><a href="tools/foxalien-cnc.html"><strong>FoxAlien CNC</strong><span>CNC Router training page</span></a><a href="tools/genmitsu-cnc.html"><strong>Genmitsu CNC</strong><span>CNC Router training page</span></a></div></div>
+<div class="card span-5"><h2>Chip Load Simulator</h2><div class="sim"><div class="controls"><label>Feed Rate<input id="feedRate" max="80" min="5" oninput="updateCNCSim()" type="range" value="25"/></label><label>RPM<input id="rpm" max="24000" min="5000" oninput="updateCNCSim()" type="range" value="12000"/></label><label>Flutes<select id="flutes" onchange="updateCNCSim()"><option>1</option><option selected="">2</option><option>3</option><option>4</option></select></label></div><div class="output" id="cncOutput"></div></div></div>
+<div class="card span-12"><h2>Core CNC Habits</h2><ul class="checklist"><li>Secure the stock before cutting.</li><li>Preview every toolpath.</li><li>Verify bit, zero, and clearance.</li><li>Stop for chatter, burning, or unexpected motion.</li></ul></div>
+</div></section>
+<footer class="footer"><div class="footer-inner"><div><strong>Lockwood STEM FabLab</strong><br/>Train carefully. Build confidently. Leave the lab better than you found it.</div><div><a href="index.html">Certification Hub Home</a></div></div></footer><section><div class="container"><h2>Failure-Based Learning: If This Happens → Do This</h2>
+<table class="failure-table"><thead><tr><th>What You Notice</th><th>Best Response</th></tr></thead><tbody><tr><td><strong>Chatter/burning</strong></td><td>Stop; check feed/speed/workholding.</td></tr><tr><td><strong>Stock moves</strong></td><td>Emergency stop.</td></tr><tr><td><strong>Toolpath near clamps</strong></td><td>Do not run.</td></tr></tbody></table></div></section><footer class="ls-unified-footer">
+<div class="ls-unified-footer-inner">
+<div><strong>Lockwood STEM</strong><p>Engineering, fabrication, design, and advanced manufacturing resources for students.</p></div>
+<div class="ls-footer-links"><a href="../index.html">Home</a><a href="../student-dashboard.html">Student Dashboard</a><a href="../courses.html">Courses</a><a href="../fablab.html">FabLab</a><a href="index.html">Certifications</a><a href="../fabrication.html">Fabrication Request</a><a href="../resources.html">Contact</a></div>
+</div>
+</footer></body>
+</html>

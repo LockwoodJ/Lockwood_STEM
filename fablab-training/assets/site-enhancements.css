@@ -1,0 +1,152 @@
+
+/* Lockwood STEM unified platform enhancements */
+:root {
+  --ls-blue:#003399;
+  --ls-green:#33cc66;
+  --ls-yellow:#ffcc00;
+  --ls-ink:#172033;
+  --ls-muted:#5d6b82;
+  --ls-card:#ffffff;
+  --ls-border:#dfe7f1;
+}
+.ls-platform-strip,
+.ls-student-dashboard-bar,
+.ls-breadcrumbs,
+.ls-start-here,
+.ls-cert-progress,
+.ls-tool-requirements,
+.ls-unified-footer {
+  font-family: Arial, Helvetica, sans-serif;
+}
+.ls-student-dashboard-bar {
+  max-width: 1120px;
+  margin: 14px auto 0;
+  padding: 10px 14px;
+  border: 1px solid var(--ls-border);
+  border-radius: 999px;
+  background: rgba(255,255,255,.94);
+  box-shadow: 0 10px 26px rgba(23,32,51,.08);
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 30;
+}
+.ls-student-dashboard-bar a {
+  color: var(--ls-ink) !important;
+  text-decoration: none !important;
+  font-weight: 800;
+  border-radius: 999px;
+  padding: 8px 12px;
+  transition: background .18s ease, transform .18s ease, color .18s ease;
+}
+.ls-student-dashboard-bar a:hover,
+.ls-student-dashboard-bar a:focus {
+  background: var(--ls-blue);
+  color: #fff !important;
+  transform: translateY(-1px);
+}
+.ls-breadcrumbs {
+  max-width: 1120px;
+  margin: 14px auto 0;
+  color: var(--ls-muted);
+  font-size: 14px;
+  padding: 0 10px;
+}
+.ls-breadcrumbs a { color: var(--ls-blue) !important; font-weight: 800; text-decoration: none !important; }
+.ls-breadcrumbs span { color: var(--ls-muted); }
+.ls-start-here {
+  max-width: 1120px;
+  margin: 18px auto 0;
+  padding: 18px;
+  border-radius: 18px;
+  border: 1px solid rgba(51,204,102,.35);
+  background: linear-gradient(135deg, rgba(51,204,102,.13), rgba(255,204,0,.16));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.ls-start-here strong { color: var(--ls-ink); font-size: 1.05rem; }
+.ls-start-here p { margin: 4px 0 0; color: var(--ls-muted); }
+.ls-start-here a,
+.ls-primary-action {
+  display: inline-block;
+  background: var(--ls-blue);
+  color: #fff !important;
+  text-decoration: none !important;
+  border-radius: 999px;
+  padding: 10px 14px;
+  font-weight: 900;
+  box-shadow: 0 8px 20px rgba(0,51,153,.18);
+}
+.ls-cert-progress {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+.ls-cert-step {
+  background: #fff;
+  border: 1px solid var(--ls-border);
+  border-top: 6px solid var(--ls-green);
+  border-radius: 16px;
+  padding: 15px;
+  box-shadow: 0 8px 22px rgba(23,32,51,.06);
+}
+.ls-cert-step:nth-child(2){border-top-color:var(--ls-yellow)}
+.ls-cert-step:nth-child(3){border-top-color:var(--ls-blue)}
+.ls-cert-step:nth-child(4){border-top-color:#79a9ff}
+.ls-cert-step strong { display:block; color:var(--ls-blue); margin-bottom:4px; }
+.ls-cert-step p { margin:0; color:var(--ls-muted); font-size:14px; }
+.ls-tool-requirements {
+  max-width: 1120px;
+  margin: 18px auto 0;
+  border: 1px solid var(--ls-border);
+  border-radius: 18px;
+  background: #fff;
+  padding: 18px;
+  box-shadow: 0 10px 26px rgba(23,32,51,.06);
+}
+.ls-tool-requirements h2 { margin: 0 0 10px; color: var(--ls-blue); font-size: 1.35rem; }
+.ls-requirement-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; }
+.ls-req-card { border:1px solid var(--ls-border); border-radius:14px; padding:12px; background:#fbfdff; }
+.ls-req-card strong { display:block; color:var(--ls-ink); margin-bottom:3px; }
+.ls-req-card span { color:var(--ls-muted); font-size:14px; }
+.ls-unified-footer {
+  margin: 34px auto 0;
+  padding: 28px 18px;
+  background: #101827;
+  color: #fff;
+  border-top: 5px solid var(--ls-green);
+}
+.ls-unified-footer-inner { max-width:1120px; margin:0 auto; display:grid; grid-template-columns: 1.2fr 2fr; gap:18px; align-items:start; }
+.ls-unified-footer strong { display:block; font-size:1.1rem; margin-bottom:6px; }
+.ls-unified-footer p { margin:0; color:rgba(255,255,255,.74); }
+.ls-footer-links { display:flex; flex-wrap:wrap; gap:8px; justify-content:flex-end; }
+.ls-footer-links a { color:#fff !important; text-decoration:none !important; font-weight:800; border:1px solid rgba(255,255,255,.18); border-radius:999px; padding:8px 10px; }
+.ls-footer-links a:hover { background:rgba(255,255,255,.14); }
+.ls-dashboard-hero { background: linear-gradient(135deg, var(--ls-blue), #001d66); color:#fff; border-radius:28px; padding:38px 30px; box-shadow:0 18px 45px rgba(0,51,153,.18); }
+.ls-dashboard-hero h1 { margin:0 0 8px; font-size:clamp(2.2rem, 5vw, 4.5rem); letter-spacing:-.04em; line-height:.95; }
+.ls-dashboard-hero p { color:rgba(255,255,255,.86); max-width:760px; font-size:1.12rem; }
+.ls-dashboard-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin-top:20px; }
+.ls-dashboard-card { background:#fff; color:var(--ls-ink); border:1px solid var(--ls-border); border-radius:20px; padding:20px; box-shadow:0 10px 26px rgba(23,32,51,.06); transition:transform .18s ease, box-shadow .18s ease; }
+.ls-dashboard-card:hover { transform:translateY(-3px); box-shadow:0 18px 38px rgba(23,32,51,.12); }
+.ls-dashboard-card h2 { margin:0 0 8px; color:var(--ls-blue); }
+.ls-dashboard-card p { color:var(--ls-muted); }
+.ls-dashboard-card a { display:inline-block; margin-top:8px; color:#fff !important; background:var(--ls-blue); padding:9px 12px; border-radius:999px; text-decoration:none !important; font-weight:900; }
+.ls-failure-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin-top:18px; }
+.ls-failure-card { border:1px solid var(--ls-border); border-radius:18px; background:#fff; padding:18px; }
+.ls-failure-card h3 { margin:0 0 8px; color:var(--ls-blue); }
+.ls-failure-card p { color:var(--ls-muted); }
+@media (max-width:900px){
+ .ls-cert-progress,.ls-requirement-grid,.ls-dashboard-grid,.ls-failure-grid,.ls-unified-footer-inner{grid-template-columns:1fr}
+ .ls-footer-links{justify-content:flex-start}
+ .ls-student-dashboard-bar{border-radius:18px}
+}
+@media (prefers-reduced-motion: reduce){
+ .ls-student-dashboard-bar a,.ls-dashboard-card{transition:none!important}
+ .ls-student-dashboard-bar a:hover,.ls-dashboard-card:hover{transform:none!important}
+}

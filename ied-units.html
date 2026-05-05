@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>IED Units | Lockwood STEM</title>
+<style>
+:root {
+  --primary: #003399;
+  --secondary: #0054c8;
+  --accent: #33cc66;
+  --soft: rgba(0, 51, 153, 0.12);
+  --text: #1f2937;
+  --muted: #667085;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(180deg, #ffffff, #f6f9ff);
+  color: var(--text);
+}
+
+.page {
+  max-width: 1200px;
+  margin: auto;
+  padding: 24px;
+}
+
+.hero {
+  position: relative;
+  padding: 40px;
+  border-radius: 32px;
+  background: rgba(255,255,255,0.85);
+  box-shadow: 0 24px 70px rgba(0,51,153,0.15);
+}
+
+.floating-logo {
+  position: absolute;
+  top: -30px;
+  right: 30px;
+  width: 140px;
+  height: 140px;
+  border-radius: 30px;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 20px 50px rgba(0,51,153,0.2);
+}
+
+.floating-logo img {
+  width: 110px;
+}
+
+h1 {
+  margin: 0 0 10px;
+  font-size: 3rem;
+  color: var(--primary);
+}
+
+.subtitle {
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.units-grid {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.unit-card {
+  background: rgba(255,255,255,0.9);
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 14px 40px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 220px;
+  transition: 0.2s;
+}
+
+.unit-card:hover {
+  transform: translateY(-5px);
+}
+
+.unit-title {
+  font-weight: 900;
+  font-size: 1.2rem;
+  color: var(--primary);
+}
+
+.unit-btn {
+  margin-top: 20px;
+  text-align: center;
+  padding: 12px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
+  text-decoration: none;
+  font-weight: 900;
+}
+
+@media(max-width: 900px){
+  .units-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .floating-logo {
+    position: relative;
+    top: auto;
+    right: auto;
+    margin-bottom: 20px;
+  }
+}
+</style>
+<link href="assets/lockwood-polish.css" rel="stylesheet"/>
+<link href="assets/site-enhancements.css" rel="stylesheet"/></head>
+<body class="ls-visual-upgrade ls-theme-ied">
+<header class="ls-global-header">
+<nav aria-label="Main navigation" class="ls-global-nav">
+<a aria-label="Lockwood STEM Home" class="ls-global-brand" href="index.html">
+<img alt="Lockwood STEM logo" src="assets/lockwood-stem-logo.png"/>
+<span>Lockwood STEM</span>
+</a>
+<div class="ls-global-links">
+<a href="index.html">Home</a>
+<a href="agenda.html">Agenda</a>
+<a href="courses.html">Courses</a>
+<a href="ied.html">IED</a>
+<a href="poe.html">POE</a>
+<a href="adm.html">Advanced Manufacturing</a>
+<a href="fablab.html">FabLab</a>
+<a href="fablab-training/index.html">Certification Hub</a>
+<a href="resources.html">Resources</a>
+<a class="ls-global-cta" href="fabrication.html">Submit Fabrication Request</a>
+</div>
+</nav>
+</header><nav aria-label="Student quick links" class="ls-student-dashboard-bar"><a href="student-dashboard.html">Dashboard</a><a href="courses.html">Courses</a><a href="fablab.html">FabLab</a><a href="fablab-training/index.html">Certifications</a><a href="fablab-training/tool-directory.html">Tool Directory</a><a href="fablab-training/lab-safety-contract.html">Safety Contract</a><a href="fabrication.html">Fabrication Request</a><a href="fablab-faq.html">FAQ</a></nav><nav aria-label="Breadcrumb" class="ls-breadcrumbs"><a href="index.html">Home</a> <span>›</span> <a href="ied.html">IED</a> <span>›</span> <span>IED Units</span></nav>
+<div class="page">
+<section class="hero">
+<div class="floating-logo">
+<img src="assets/ied-logo.png"/>
+</div>
+<h1>IED Units</h1>
+<p class="subtitle">Select a unit to access lessons, materials, and activities.</p>
+</section>
+<div class="units-grid">
+<div class="unit-card">
+<div class="unit-title">Unit 1<br/>Design and Problem Solving</div>
+<a class="unit-btn" href="unit-1-design-and-problem-solving.html">Go to Unit</a>
+</div>
+<div class="unit-card">
+<div class="unit-title">Unit 2<br/>Assembly Design</div>
+<a class="unit-btn" href="unit-2-assembly-design.html">Go to Unit</a>
+</div>
+<div class="unit-card">
+<div class="unit-title">Unit 3<br/>Thoughtful Product Design</div>
+<a class="unit-btn" href="unit-3-thoughtful-product-design.html">Go to Unit</a>
+</div>
+<div class="unit-card">
+<div class="unit-title">Unit 4<br/>Making Things Move</div>
+<a class="unit-btn" href="unit-4-making-things-move.html">Go to Unit</a>
+</div>
+</div>
+</div>
+<footer class="ls-global-footer">
+<strong>Lockwood STEM</strong> | Engineering • Manufacturing • Innovation
+  <div class="ls-footer-links">
+<a href="index.html">Home</a>
+<a href="courses.html">Courses</a>
+<a href="fablab.html">FabLab</a>
+<a href="fabrication.html">Fabrication Request</a>
+</div>
+</footer>
+<footer class="ls-unified-footer">
+<div class="ls-unified-footer-inner">
+<div><strong>Lockwood STEM</strong><p>Engineering, fabrication, design, and advanced manufacturing resources for students.</p></div>
+<div class="ls-footer-links"><a href="index.html">Home</a><a href="student-dashboard.html">Student Dashboard</a><a href="courses.html">Courses</a><a href="fablab.html">FabLab</a><a href="fablab-training/index.html">Certifications</a><a href="fabrication.html">Fabrication Request</a><a href="resources.html">Contact</a></div>
+</div>
+</footer></body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>3D Printers | FabLab Certification Hub</title>
+<link href="assets/style.css" rel="stylesheet"/>
+<script defer="" src="assets/script.js"></script>
+<style id="lockwood-merged-bridge-styles">
+  .ls-bridge-nav{font-family:Arial,Helvetica,sans-serif;background:#003399;color:#fff;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;box-shadow:0 4px 16px rgba(0,0,0,.16);position:relative;z-index:9999}
+  .ls-bridge-nav a{color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:7px 10px;transition:background .2s ease,transform .2s ease}
+  .ls-bridge-nav a:hover{background:rgba(255,255,255,.16);transform:translateY(-1px)}
+  .ls-bridge-brand{display:flex;align-items:center;gap:8px;font-weight:900;letter-spacing:.01em}
+  .ls-bridge-mark{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:10px;background:#33cc66;color:#003399;font-weight:900}
+  .ls-bridge-links{display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+  .ls-bridge-cta{background:#ffcc00!important;color:#172033!important}
+</style>
+<link href="assets/site-enhancements.css" rel="stylesheet"/></head>
+<body><header class="site-header"><div class="nav"><a class="brand" href="index.html"><span class="brand-mark">LS</span><span>FabLab Certification Hub</span></a><nav class="nav-links"><a href="index.html">Home</a><a href="level-1.html">Level 1</a><a href="level-2.html">Level 2</a><a href="level-3.html">Level 3</a><a href="level-4.html">Level 4</a></nav></div></header><nav aria-label="Student quick links" class="ls-student-dashboard-bar"><a href="../student-dashboard.html">Dashboard</a><a href="../courses.html">Courses</a><a href="../fablab.html">FabLab</a><a href="index.html">Certifications</a><a href="tool-directory.html">Tool Directory</a><a href="lab-safety-contract.html">Safety Contract</a><a href="../fabrication.html">Fabrication Request</a><a href="../fablab-faq.html">FAQ</a></nav><nav aria-label="Breadcrumb" class="ls-breadcrumbs"><a href="../index.html">Home</a> <span>›</span> <a href="../fablab.html">FabLab</a> <span>›</span> <a href="index.html">Certifications</a> <span>›</span> <span>3D Printers</span></nav><section aria-label="FabLab start here" class="ls-start-here">
+<div><strong>Start Here</strong><p>Begin with safety expectations and certification before using FabLab tools or submitting fabrication work.</p></div>
+<div><a href="index.html">Start Certification</a> <a href="../fabrication.html">Submit Fabrication Request</a></div>
+</section><section aria-label="Tool requirements" class="ls-tool-requirements">
+<h2>Before You Use This Tool</h2>
+<div class="ls-requirement-grid">
+<div class="ls-req-card"><strong>Required Certification</strong><span>Level 2: 3D Printer Certification</span></div>
+<div class="ls-req-card"><strong>Required PPE</strong><span>Safety glasses near active equipment</span></div>
+<div class="ls-req-card"><strong>Required File / Plan</strong><span>STL, 3MF, or approved sliced file</span></div>
+<div class="ls-req-card"><strong>Common Mistake</strong><span>Check orientation, scale, and supports before submitting.</span></div>
+</div>
+</section>
+<section class="hero"><div class="hero-inner"><div class="breadcrumbs"><a href="level-2.html">Level 2</a> / 3D Printers</div><div class="eyebrow">Digital Fabrication</div><h1>3D Printer Certification</h1><p>Start here for 3D printing. Then open the specific machine page for the Bambu Lab P1S hands-on training.</p></div></section>
+<section><div class="container grid">
+<div class="card span-7"><h2>Machine-Specific Training</h2><div class="subpage-list"><a href="tools/bambulab-p1s.html"><strong>Bambu Lab P1S</strong><span>3D Printer training page</span></a></div></div>
+<div class="card span-5"><h2>Print Settings Simulator</h2><div class="sim"><div class="controls"><label>Layer Height<input id="layerHeight" max="0.32" min="0.12" oninput="updatePrinterSim()" step="0.04" type="range" value="0.20"/></label><label>Infill %<input id="infill" max="80" min="5" oninput="updatePrinterSim()" type="range" value="20"/></label><label>Supports<select id="supports" onchange="updatePrinterSim()"><option value="no">No</option><option value="yes">Yes</option></select></label></div><div class="output" id="printerOutput"></div></div></div>
+<div class="card span-12"><h2>Core 3D Printing Habits</h2><ul class="checklist"><li>Start with a clean, printable CAD model.</li><li>Preview before printing.</li><li>Watch the first layer.</li><li>Document failures and improve the design.</li></ul></div>
+</div></section>
+<footer class="footer"><div class="footer-inner"><div><strong>Lockwood STEM FabLab</strong><br/>Train carefully. Build confidently. Leave the lab better than you found it.</div><div><a href="index.html">Certification Hub Home</a></div></div></footer><section><div class="container"><h2>Failure-Based Learning: If This Happens → Do This</h2>
+<table class="failure-table"><thead><tr><th>What You Notice</th><th>Best Response</th></tr></thead><tbody><tr><td><strong>First layer fails</strong></td><td>Stop early and fix setup.</td></tr><tr><td><strong>Supports excessive</strong></td><td>Re-orient or adjust support settings.</td></tr><tr><td><strong>Print too long</strong></td><td>Simplify settings or choose another process.</td></tr></tbody></table></div></section><footer class="ls-unified-footer">
+<div class="ls-unified-footer-inner">
+<div><strong>Lockwood STEM</strong><p>Engineering, fabrication, design, and advanced manufacturing resources for students.</p></div>
+<div class="ls-footer-links"><a href="../index.html">Home</a><a href="../student-dashboard.html">Student Dashboard</a><a href="../courses.html">Courses</a><a href="../fablab.html">FabLab</a><a href="index.html">Certifications</a><a href="../fabrication.html">Fabrication Request</a><a href="../resources.html">Contact</a></div>
+</div>
+</footer></body>
+</html>
